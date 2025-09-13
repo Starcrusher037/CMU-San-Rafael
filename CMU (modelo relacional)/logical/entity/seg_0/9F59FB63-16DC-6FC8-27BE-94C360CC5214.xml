@@ -1,0 +1,33 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9F59FB63-16DC-6FC8-27BE-94C360CC5214" name="RESULTADO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:17:03 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_solicitud_examen" id="C21AFFBD-6908-DCA6-D8BF-E62BBCD54003">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:29:23 UTC</createdTime>
+<generatorID>BE42224A-3540-884A-1CC6-16F79CC1A764</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<referedAttribute>CA983761-77E4-B423-D7D3-093EDB5DF7BC</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

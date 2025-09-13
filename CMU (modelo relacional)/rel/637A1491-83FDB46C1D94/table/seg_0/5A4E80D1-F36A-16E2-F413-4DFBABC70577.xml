@@ -1,0 +1,171 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5A4E80D1-F36A-16E2-F413-4DFBABC70577" name="PACIENTE">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>7E4AF4B4-3B45-DA01-AB01-7BE067A59136</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_paciente" id="01BCF889-72A1-FE9C-91CD-4781CBF22F8D">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>31798C48-9D63-0F5F-2A1C-5A5B239EA423</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="p_nombre" id="AE32E17E-7ABE-5EDC-0129-5A54CABA2F19">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>0D308BD8-62F1-3EA9-7522-257D2CC1E98E</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="s_nombre" id="C1FC8BDF-C821-2784-4630-45710DE88C78">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>1C9E86C3-104D-78F1-2EF6-4EA497DADA41</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="a_paterno" id="C658CF34-F5CA-ABC5-9C4E-0C67616BA710">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>C59FDA0C-FA04-CB2F-DC6C-F52BD7D38EDC</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="a_materno" id="A12125B4-9F2A-8515-5010-BC754DE87D46">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>902A859D-E469-ECCF-3E25-8E25B0B69C4E</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_nacimiento" id="4D02BC1A-D9E2-87FD-6751-B740D364EF09">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>99DC6BF9-C80A-81CF-C3AA-3306FB51976E</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sexo" id="404BAD0A-102C-B234-9D9A-141F004528F7">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>66E303A9-9FFE-5CE4-5FE9-1244D6AA086D</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<constraintName>CK_PACIENTE_SEXO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;F&quot;" description="FEMENINO"/>
+<valueDef value="&quot;M&quot;" description="MASCULINO"/>
+<valueDef value="&quot;O&quot;" description="NO ESPECIFICA/OTRO"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="37068D59-6341-EC13-2027-7F57F5446B84">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>D117A821-25ED-C621-F3C4-C2E4A66D3CE2</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40</dataTypeSize>
+<ownDataTypeParameters>40,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_usuario" id="21F2A9DB-217A-C344-DB2E-FFCEDF8E957F">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>FE5B040F-7A07-177A-39DB-16238C465F8B</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<constraintName>CK_PACIENTE_TIPO_PACIENTE</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;ESTUDIANTE&quot;" description=""/>
+<valueDef value="&quot;EXTERNO&quot;" description=""/>
+<valueDef value="&quot;FUNCIONARIO&quot;" description="TRABAJADOR DEL CMU"/>
+</listOfValues>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COMUNA_id_comuna" id="E562D6C9-0652-DA2A-D282-7CC091FCC935">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>AF9E7E38-CB74-1C67-73C0-7C7677E1F2F6</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6AA1D27F-9491-07B5-0657-DB9282A6F609" referredColumn="D367204C-1581-457A-EFAA-71E140018862"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E7B90B40-F7B7-2736-6878-EA099E3CF3BF" name="PK_PACIENTE">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>D0321E10-5386-F053-5B5A-DBB9A6EA046F</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="01BCF889-72A1-FE9C-91CD-4781CBF22F8D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4FA51731-FA43-2266-B152-C91B785DD54B" name="FK_PACIENTE_COM">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>DA87CCA2-88D8-21BE-F1AA-A3BD51674360</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E562D6C9-0652-DA2A-D282-7CC091FCC935"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

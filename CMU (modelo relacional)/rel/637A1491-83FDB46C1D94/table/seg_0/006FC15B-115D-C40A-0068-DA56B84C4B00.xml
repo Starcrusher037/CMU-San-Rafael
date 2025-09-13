@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="006FC15B-115D-C40A-0068-DA56B84C4B00" name="SOLICITUD_EXAMEN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>DAFFD53F-4429-C6B3-D8DA-B1D04108FD61</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_solicitud_examen" id="E8929F7D-DD95-ACC6-19FE-51123A72DFFC">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>CA983761-77E4-B423-D7D3-093EDB5DF7BC</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_solicitud" id="27E70CE2-9A57-18FF-DCC7-BDA0977DF921">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>2A7ACBEF-AC99-1F88-4822-21AE9C9DA024</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ATENCION_MEDICA_id_atencion" id="941C44CA-3430-6BDF-75CF-BEC720464B34">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>A2A53E2C-E499-E7DC-018D-7FD5C66892A6</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="36D086B9-9D4A-E78C-A536-8A974254D4F9" referredColumn="197B51D5-4AEA-9965-D07C-49BEED43A829"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7FEAABD0-EEA7-5517-3745-F0F89244EB2D" name="PK_SOLICITUD_EXAMEN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>446FBDF3-0003-DAE5-E3D6-957A0030BE42</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E8929F7D-DD95-ACC6-19FE-51123A72DFFC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7A8E54C4-3FA8-66EE-11EB-D820F5676E15" name="FK_SOLI_EXAMEN_ATC_MEDICA">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>03C42EEC-AAB5-4A73-C30A-CAA91A793375</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="941C44CA-3430-6BDF-75CF-BEC720464B34"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

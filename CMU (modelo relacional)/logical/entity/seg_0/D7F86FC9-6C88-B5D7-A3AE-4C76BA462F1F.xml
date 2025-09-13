@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D7F86FC9-6C88-B5D7-A3AE-4C76BA462F1F" name="EQUIPO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:07:22 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_equipo" id="A3B37053-38C1-BD67-3074-D77D0721C913">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:07:40 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_equipo" id="BBF90A7C-6574-012C-C324-2F09DD0990B9">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:07:55 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<constraintName>CK_EQUIPO_NOMBRE_EQUIPO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;LABORATORIO CLINICO&quot;" description=""/>
+<valueDef value="&quot;MEDICINA GENERAL&quot;" description=""/>
+<valueDef value="&quot;SALUD MENTAL&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="12A51419-8B52-C7A3-9B46-933B873AB9C8" name="EQUIPO PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:07:53 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A3B37053-38C1-BD67-3074-D77D0721C913</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="B76E1125-14DA-6CBD-34F2-80C90E41DB86" name="UK_EQUIPO_NOM_EQUIPO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 23:02:07 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<newElementsIDs>BBF90A7C-6574-012C-C324-2F09DD0990B9</newElementsIDs>
+<usedAttributes>
+<attributeRef>BBF90A7C-6574-012C-C324-2F09DD0990B9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

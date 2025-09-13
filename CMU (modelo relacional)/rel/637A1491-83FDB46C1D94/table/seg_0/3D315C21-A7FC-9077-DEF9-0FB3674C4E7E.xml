@@ -1,0 +1,67 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3D315C21-A7FC-9077-DEF9-0FB3674C4E7E" name="SOLICITUD_PROCEDIMIENTO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>8BA386BB-615D-C6B9-A2A9-54648975C8DC</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SOLI_EXAMEN_id_soli_examen" id="CABB0775-4903-0BDA-98CC-E9180832372F">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>4280F273-F5E5-873E-33F2-81AD4E0ECA92</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0C873EAF-96BF-6575-E1FA-ADA2ABC5F2E7" referredColumn="E8929F7D-DD95-ACC6-19FE-51123A72DFFC"/>
+</associations>
+</Column>
+<Column name="PROCEDIMIENTO_id_procedimiento" id="600F7CB2-9BD2-35EF-717C-F024DF4FD0AD">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>C1AEFF88-32FC-7818-7785-C1BA46320B8E</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="ED5925F8-D807-FD01-6D47-830693133E7F" referredColumn="42325467-B24D-C7AF-2EAC-E66351F9036C"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FA830176-5DC9-03DE-93D0-480F0DA61B0E" name="FK_SOLI_PROC_SOLI_EXAMEN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>64E550C7-A05F-17FE-5766-5704F5A711A8</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CABB0775-4903-0BDA-98CC-E9180832372F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="43040FE0-17C2-F1EE-E4DD-719775EB3256" name="FK_SOLI_PROC_PROC">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>2E3B5553-30D2-5576-F22F-CEB53C11D41D</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="600F7CB2-9BD2-35EF-717C-F024DF4FD0AD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

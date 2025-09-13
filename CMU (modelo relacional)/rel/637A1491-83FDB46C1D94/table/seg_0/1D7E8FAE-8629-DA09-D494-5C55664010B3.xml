@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1D7E8FAE-8629-DA09-D494-5C55664010B3" name="TIPO_PAGO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>32617BA8-1475-6C12-392D-BF6960EEB38A</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_tipo_pago" id="678C0470-9A7C-F68D-6940-D03774F7832B">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>959AB4D7-82DC-B110-6DB5-A333568308F2</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_pago" id="0D64D661-4945-E3BA-2790-F3041C87CAAC">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>E86E1B63-6323-0FEF-716D-8049FC089010</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<constraintName>CK_TIPO_PAGO_NOMBRE_PAGO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;CREDITO&quot;" description=""/>
+<valueDef value="&quot;DEBITO&quot;" description=""/>
+<valueDef value="&quot;EFECTIVO&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ATENCION_MEDICA_id_atencion" id="A15D2E84-A329-2CFD-1E3B-F7A23D347578">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>DD381A46-DE2F-5A7A-AFF9-4140E1678759</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0FA17B33-51BF-A802-4A6D-DA2F6569E828" referredColumn="197B51D5-4AEA-9965-D07C-49BEED43A829"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BD886602-B0C2-458D-C46C-D506640A5867" name="PK_TIPO_PAGO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>02AFE84C-EA74-0468-BC07-883980944A62</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="678C0470-9A7C-F68D-6940-D03774F7832B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F3CEFE79-E346-B845-D1FA-26A91704DF9F" name="TIPO_PAGO_nombre_pago_UN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>4AE9A7B5-E96C-A46E-C302-E0741B40BB9B</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0D64D661-4945-E3BA-2790-F3041C87CAAC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CF4167DE-3B25-D197-CBC7-D302015E2ECC" name="FK_TIPO_PAGO_ATC_MED">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>D9D3FE29-8319-5E9B-FB86-6604E14619AB</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A15D2E84-A329-2CFD-1E3B-F7A23D347578"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

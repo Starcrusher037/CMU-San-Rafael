@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="9332F178-960C-AB7E-2CB0-05935FB55A59" containerWithKeyObject="4783EE02-D493-5D58-F5D5-8EA4A5602F67" localFKIndex="2D77CF54-2541-75C9-CB4E-CE03004B8068" name="FK_MEDICO_PREV">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>9CE788BC-224D-84F2-82E2-CFB1B580D03D</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<referredTableLongName>PREVISION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6FE2AD23-B978-90D7-CC98-20782D7947CE</referredTableID>
+<keyObject>2D6D9F6A-B175-DEE7-7736-4C6030681D7F</keyObject>
+<referredKeyID>2D6D9F6A-B175-DEE7-7736-4C6030681D7F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_prevision</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

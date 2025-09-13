@@ -1,0 +1,65 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6FE2AD23-B978-90D7-CC98-20782D7947CE" name="PREVISION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>178B258E-D830-BED8-38C5-1B0101F4D921</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_prevision" id="E3CBE245-32D8-828B-382D-44278239620B">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>3A5B504A-A1D9-5AB1-DD76-8D6A7D2B0553</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_prevision" id="811916D7-3193-F0D7-70CD-162FE0CF34C7">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>87CF2413-A63E-CAF4-59BE-1D4855F22438</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<constraintName>CK_PREVISION_NOMBRE_PREV</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;FONASA&quot;" description=""/>
+<valueDef value="&quot;ISAPRE&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2D6D9F6A-B175-DEE7-7736-4C6030681D7F" name="PK_PREVISION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>6F162BED-58C5-3EED-E112-1CD9548BB51F</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E3CBE245-32D8-828B-382D-44278239620B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="229A0205-D77E-E112-2AA8-153D48A666E8" name="PREVISION_nombre_prevision_UN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>C19D24B6-3896-C7B9-48FC-32224D1BD229</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="811916D7-3193-F0D7-70CD-162FE0CF34C7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

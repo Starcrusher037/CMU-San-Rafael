@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="ED5925F8-D807-FD01-6D47-830693133E7F" containerWithKeyObject="3D315C21-A7FC-9077-DEF9-0FB3674C4E7E" localFKIndex="43040FE0-17C2-F1EE-E4DD-719775EB3256" name="FK_SOLI_PROC_PROC">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>2E3B5553-30D2-5576-F22F-CEB53C11D41D</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<referredTableLongName>PROCEDIMIENTO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>41AABD0E-51F7-6FA0-F408-7603755ECEEC</referredTableID>
+<keyObject>2496C996-F3DE-2405-3A3E-F4C82D61C927</keyObject>
+<referredKeyID>2496C996-F3DE-2405-3A3E-F4C82D61C927</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_procedimiento</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

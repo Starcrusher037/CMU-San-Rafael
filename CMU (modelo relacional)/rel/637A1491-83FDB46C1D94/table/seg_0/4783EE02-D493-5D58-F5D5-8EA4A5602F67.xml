@@ -1,0 +1,227 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4783EE02-D493-5D58-F5D5-8EA4A5602F67" name="MEDICO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>0C6F8E35-185E-8A01-E33B-5AC8BBDD3C25</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_medico" id="20BCA2D7-6E7B-FD66-910A-42526A0A8DBD">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>481DA078-F96C-E306-C042-253764182934</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="p_nombre" id="8AA8F731-38E6-3C96-E7DA-3023B292C6BF">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>20C3716B-75E9-7A2D-39BE-217CA18531E9</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="s_nombre" id="9468A7EC-0D5C-B32E-5EB1-5469099875C2">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>CDEE190B-2BD8-7B26-D7FD-A016B334E1DD</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="a_paterno" id="E8483C1F-38C5-72B9-D187-4BFECCDFDF4F">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>4A730544-80B7-713E-7806-9E4E8E6A1A1F</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="a_materno" id="08EEE46B-C2A7-E029-9B6B-624EAC4FDA27">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>324992D5-1A5E-C15F-0302-6042D7CB8191</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_ingreso" id="1F306B17-2B99-583C-97F0-DFB9196AB0AC">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>6DBEDF89-31CD-534F-FC08-7445675B9EE7</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AFP_id_afp" id="5308B10B-2845-4C8A-33B7-2036B4753E10">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>09CECA95-69A3-33CE-3263-652C9B8723D4</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="58024AE7-367E-3FAD-394F-FE4981992E24" referredColumn="3375C0B9-6A1B-B0C5-8CBF-E1B9345B6007"/>
+</associations>
+</Column>
+<Column name="PREVISION_id_prevision" id="07B63536-C577-4107-8C86-50D73C304D39">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>C95751CF-FDE1-326A-CB4B-802CB886131D</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9332F178-960C-AB7E-2CB0-05935FB55A59" referredColumn="E3CBE245-32D8-828B-382D-44278239620B"/>
+</associations>
+</Column>
+<Column name="EQUIPO_id_equipo" id="D672AC07-666E-F590-A5DF-C3FC173BF3C5">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>B9D8C49B-7932-F714-EEB8-815585365971</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7F7BF1C1-5C7B-0526-8351-0B847EB086D2" referredColumn="794F8037-A009-F0FA-C4BB-8E3CAE3FB294"/>
+</associations>
+</Column>
+<Column name="MEDICO_rut_medico" id="F7BD37EE-ADFC-8E44-4F36-D15C8CE2D80E">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>C5C94A47-97FE-C2CF-C0AD-5C05C90D68AB</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6CEEF594-9AA5-9AB5-C1D1-861C97B4E8DC" referredColumn="20BCA2D7-6E7B-FD66-910A-42526A0A8DBD"/>
+</associations>
+</Column>
+<Column name="ESPECIALIDAD_id_especialidad" id="E104F1CB-CAA1-24A4-011F-BA369A38EAA1">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>189D84A9-1FAA-8F78-109B-B25999DA2289</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CB55C5DD-0E89-DA89-1270-11A72CEF2988" referredColumn="DFC93A41-3FD7-66BA-F505-41A5FB86321A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="77247E8C-0C36-A026-6E9D-2C864933FF17" name="PK_MEDICO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>C32799A3-A3A7-4B70-B6C6-74F55EB8D1D3</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="20BCA2D7-6E7B-FD66-910A-42526A0A8DBD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B413A7FA-1BC2-694E-1D1B-EDF859D89262" name="FK_MEDICO_ESP">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>01C8EC4F-94E8-69C1-A25C-E7854DF566E9</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E104F1CB-CAA1-24A4-011F-BA369A38EAA1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BBBDBE1A-C984-1170-3724-1261F8991245" name="FK_MEDICO_AFP">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>537908AD-810A-5D1F-9832-D84D57CB7C16</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5308B10B-2845-4C8A-33B7-2036B4753E10"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2D77CF54-2541-75C9-CB4E-CE03004B8068" name="FK_MEDICO_PREV">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>9CE788BC-224D-84F2-82E2-CFB1B580D03D</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="07B63536-C577-4107-8C86-50D73C304D39"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5DB0397F-7CB8-80B1-6DB2-EA749D84543A" name="FK_MEDICO_EQUIPO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>6AB8EE4C-9DEE-773D-66E4-949AED3D5953</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D672AC07-666E-F590-A5DF-C3FC173BF3C5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6D291CBE-9028-369F-9BB6-C69E945EF008" name="FK_MEDICO_MEDICO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>87DE3607-CA50-31E6-EAC4-C023A3B22263</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7BD37EE-ADFC-8E44-4F36-D15C8CE2D80E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

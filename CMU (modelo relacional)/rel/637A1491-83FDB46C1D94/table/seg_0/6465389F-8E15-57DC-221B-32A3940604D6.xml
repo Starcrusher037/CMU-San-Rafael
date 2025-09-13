@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6465389F-8E15-57DC-221B-32A3940604D6" name="REGION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>1E236A05-41D6-633C-1E23-E3089C09952A</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_region" id="230D1B05-840B-B6F8-8578-FE3F0FAB098D">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>06216D11-C010-4DB0-8133-2D3B9840B8E7</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_region" id="26E1A11B-A4AB-127B-8ED6-13F3759A3FE4">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>F2B06AC0-DC76-00F9-2B44-8603E954D938</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<constraintName>CK_REGION_NOMBRE_REGION</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;ANTOFAGASTA&quot;" description=""/>
+<valueDef value="&quot;ARICA Y PARINACOTA&quot;" description=""/>
+<valueDef value="&quot;ATACAMA&quot;" description=""/>
+<valueDef value="&quot;AYSEN&quot;" description=""/>
+<valueDef value="&quot;BIO_BIO&quot;" description=""/>
+<valueDef value="&quot;COQUIMBO&quot;" description=""/>
+<valueDef value="&quot;DE LOS RIOS&quot;" description=""/>
+<valueDef value="&quot;LA ARAUCANIA&quot;" description=""/>
+<valueDef value="&quot;LOS LAGOS&quot;" description=""/>
+<valueDef value="&quot;MAGALLANES&quot;" description=""/>
+<valueDef value="&quot;MAULE&quot;" description=""/>
+<valueDef value="&quot;METROPOLITANA&quot;" description=""/>
+<valueDef value="&quot;O&apos;HIGGINS&quot;" description=""/>
+<valueDef value="&quot;TARAPACA&quot;" description=""/>
+<valueDef value="&quot;VALPARAISO&quot;" description=""/>
+<valueDef value="&quot;ÑUBLE&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4F5A954C-CC24-F6A0-713F-44B7B6640AE3" name="PK_REGION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>72E37923-F0FC-7521-689D-92E7721A3568</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="230D1B05-840B-B6F8-8578-FE3F0FAB098D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="70F91D10-F81C-71EB-41EF-8FC4BFDFFECC" name="REGION_nombre_region_UN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>BBC5B915-28D2-C049-3EE2-F3C9BB40345D</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="26E1A11B-A4AB-127B-8ED6-13F3759A3FE4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="CD989D62-EB38-9589-2BAD-C3EAD01FE519">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 02:55:41 UTC</createdTime>
+<ownerDesignName>CMU_San Rafael</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

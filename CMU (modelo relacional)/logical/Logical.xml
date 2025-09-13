@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="2C2BA149-8295-9454-E072-8298CAFEA220" mainViewID="9822A4FA-2634-7CE8-D03F-5F61AE07E5AC">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 02:55:40 UTC</createdTime>
+<ownerDesignName>CMU_San Rafael</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

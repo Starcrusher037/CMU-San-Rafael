@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="AF3B7185-434A-36CC-726E-07DBD869909F" containerWithKeyObject="8DDD0951-95EA-C8C2-5043-F0EE80D94AC2" localFKIndex="2CA9A7F3-DC7D-6B3D-39E1-AC16414BE258" name="FK_PAGO_ATC_TIPO_PAGO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>1D0AB982-AE0A-DB32-A31A-B58A7FDDDB9A</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<referredTableLongName>TIPO_PAGO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1D7E8FAE-8629-DA09-D494-5C55664010B3</referredTableID>
+<keyObject>BD886602-B0C2-458D-C46C-D506640A5867</keyObject>
+<referredKeyID>BD886602-B0C2-458D-C46C-D506640A5867</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_tipo_pago</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

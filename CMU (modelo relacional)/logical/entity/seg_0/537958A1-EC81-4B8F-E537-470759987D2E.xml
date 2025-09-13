@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="537958A1-EC81-4B8F-E537-470759987D2E" name="TIPO_ATENCION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:10:05 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_tipo_atencion" id="B1D005B8-C931-B008-93A2-E876F41FEB7C">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:10:20 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_tipo" id="CA2E4009-32E6-82D2-B291-BE22A238EDCD">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:10:39 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<constraintName>CK_TIPO_ATENCION_NOMBRE_TIPO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;GENERAL&quot;" description=""/>
+<valueDef value="&quot;PREVENTIVO&quot;" description=""/>
+<valueDef value="&quot;URGENCIA&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F027A53E-20F5-2B1D-CA0B-7C4E21B7D237" name="TIPO_ATENCION PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:10:38 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B1D005B8-C931-B008-93A2-E876F41FEB7C</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="69D35D37-E4CF-297B-809B-799C200705C0" name="UK_TIPO_ATC_NOMBRE_TIPO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 22:58:35 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<newElementsIDs>CA2E4009-32E6-82D2-B291-BE22A238EDCD</newElementsIDs>
+<usedAttributes>
+<attributeRef>CA2E4009-32E6-82D2-B291-BE22A238EDCD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,66 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B689C3E9-1B77-63F0-1290-92CAAC385A3C" name="TIPO_ATENCION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>537958A1-EC81-4B8F-E537-470759987D2E</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_tipo_atencion" id="84DC2103-8238-2025-B5E3-7A6E65658951">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>B1D005B8-C931-B008-93A2-E876F41FEB7C</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_tipo" id="EF7A89B0-189A-7868-8696-0A7585A9B0AF">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>CA2E4009-32E6-82D2-B291-BE22A238EDCD</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<constraintName>CK_TIPO_ATENCION_NOMBRE_TIPO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;GENERAL&quot;" description=""/>
+<valueDef value="&quot;PREVENTIVO&quot;" description=""/>
+<valueDef value="&quot;URGENCIA&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D9674643-8C9E-2431-A32D-99BDDC9A2B18" name="PK_TIPO_ATENCION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>F027A53E-20F5-2B1D-CA0B-7C4E21B7D237</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="84DC2103-8238-2025-B5E3-7A6E65658951"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="12D93423-CA8F-9B6B-4EF5-E522202FBAD6" name="TIPO_ATENCION_nombre_tipo_UN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>69D35D37-E4CF-297B-809B-799C200705C0</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EF7A89B0-189A-7868-8696-0A7585A9B0AF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

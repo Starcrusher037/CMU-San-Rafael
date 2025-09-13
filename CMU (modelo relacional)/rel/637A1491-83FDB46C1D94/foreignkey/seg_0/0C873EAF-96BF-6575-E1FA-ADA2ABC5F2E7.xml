@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="0C873EAF-96BF-6575-E1FA-ADA2ABC5F2E7" containerWithKeyObject="3D315C21-A7FC-9077-DEF9-0FB3674C4E7E" localFKIndex="FA830176-5DC9-03DE-93D0-480F0DA61B0E" name="FK_SOLI_PROC_SOLI_EXAMEN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>64E550C7-A05F-17FE-5766-5704F5A711A8</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<referredTableLongName>SOLICITUD_EXAMEN</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>006FC15B-115D-C40A-0068-DA56B84C4B00</referredTableID>
+<keyObject>7FEAABD0-EEA7-5517-3745-F0F89244EB2D</keyObject>
+<referredKeyID>7FEAABD0-EEA7-5517-3745-F0F89244EB2D</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_solicitud_examen</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

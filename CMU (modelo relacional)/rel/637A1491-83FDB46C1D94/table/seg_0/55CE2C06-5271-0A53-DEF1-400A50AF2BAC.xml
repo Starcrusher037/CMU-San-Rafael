@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="55CE2C06-5271-0A53-DEF1-400A50AF2BAC" name="ATENCION_MEDICA">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>5ACCBD20-4AA3-868F-58C0-EB25F4652F30</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_atencion" id="197B51D5-4AEA-9965-D07C-49BEED43A829">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>0F2F3B65-773E-1574-BF83-FD09C61B5BA0</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_atencion" id="D67235B6-BB84-B4E3-4804-6B33FD0CFB1C">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>C36F42CF-E07C-F9BF-18CF-5C507E211A4D</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TIPO_ATENCION_id_tipo_atencion" id="C6A26627-9E7B-B21A-1B3F-1A0FE003D603">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>10386733-C7A2-E5FC-F4B9-B502EC59426F</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6B8B988D-1545-E5CC-98F5-A6F3BFE8D2E0" referredColumn="84DC2103-8238-2025-B5E3-7A6E65658951"/>
+</associations>
+</Column>
+<Column name="MEDICO_rut_medico" id="1872CBA4-71F1-AD0E-9F58-6851F086A643">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>BE95562F-D9F5-6323-54CB-C7BA82ACAFA1</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="94633E3E-7243-E129-C73C-7F84BE44AB93" referredColumn="20BCA2D7-6E7B-FD66-910A-42526A0A8DBD"/>
+</associations>
+</Column>
+<Column name="PACIENTE_rut_paciente" id="F097DC76-1ED6-277A-B9BF-9C32A1AD93B8">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>B559D87A-A28B-D760-BE8C-ABE0E9A9112B</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E1EF7AE8-E801-9C48-A927-B1FF1D90A235" referredColumn="01BCF889-72A1-FE9C-91CD-4781CBF22F8D"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B6990067-13F9-232D-0C26-D2932764299D" name="PK_ATENCION_MEDICA">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>F31FE295-71D8-B833-080A-E7E3CB8735BE</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="197B51D5-4AEA-9965-D07C-49BEED43A829"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5C5A28D5-BC02-FC63-4A86-2FC3A579BDB0" name="FK_ATC_MEDICA_PACIENTE">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>097324AB-9232-2D2E-109F-CE4C44FAFD91</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F097DC76-1ED6-277A-B9BF-9C32A1AD93B8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AEAF1856-B7C6-3C3E-908E-7F1831831506" name="FK_ATC_MEDICA_TIPO_ATENCION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>6E327B27-7B42-F647-F69B-86CEB9EB2EAE</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C6A26627-9E7B-B21A-1B3F-1A0FE003D603"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="41CEBA95-AC35-B8F8-3552-3506ED378225" name="FK_ATC_MEDICA_MEDICO">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>D0DCD199-11CB-548D-0533-895A6702DF15</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1872CBA4-71F1-AD0E-9F58-6851F086A643"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

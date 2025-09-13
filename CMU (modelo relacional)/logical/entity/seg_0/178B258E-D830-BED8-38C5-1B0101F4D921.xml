@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="178B258E-D830-BED8-38C5-1B0101F4D921" name="PREVISION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:08:22 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_prevision" id="3A5B504A-A1D9-5AB1-DD76-8D6A7D2B0553">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:08:32 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_prevision" id="87CF2413-A63E-CAF4-59BE-1D4855F22438">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:08:50 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<constraintName>CK_PREVISION_NOMBRE_PREV</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;FONASA&quot;" description=""/>
+<valueDef value="&quot;ISAPRE&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6F162BED-58C5-3EED-E112-1CD9548BB51F" name="PREVISION PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:08:49 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3A5B504A-A1D9-5AB1-DD76-8D6A7D2B0553</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="C19D24B6-3896-C7B9-48FC-32224D1BD229" name="UK_PREV_NOMBRE_PREV">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 23:01:09 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<newElementsIDs>87CF2413-A63E-CAF4-59BE-1D4855F22438</newElementsIDs>
+<usedAttributes>
+<attributeRef>87CF2413-A63E-CAF4-59BE-1D4855F22438</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

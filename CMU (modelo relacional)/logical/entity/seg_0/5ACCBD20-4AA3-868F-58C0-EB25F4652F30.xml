@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5ACCBD20-4AA3-868F-58C0-EB25F4652F30" name="ATENCION_MEDICA">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 02:57:48 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_atencion" id="0F2F3B65-773E-1574-BF83-FD09C61B5BA0">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 02:58:10 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_atencion" id="C36F42CF-E07C-F9BF-18CF-5C507E211A4D">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 02:58:44 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo_atencion" id="10386733-C7A2-E5FC-F4B9-B502EC59426F">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:25:45 UTC</createdTime>
+<generatorID>6E327B27-7B42-F647-F69B-86CEB9EB2EAE</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<referedAttribute>B1D005B8-C931-B008-93A2-E876F41FEB7C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut_medico" id="BE95562F-D9F5-6323-54CB-C7BA82ACAFA1">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:26:36 UTC</createdTime>
+<generatorID>D0DCD199-11CB-548D-0533-895A6702DF15</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<referedAttribute>481DA078-F96C-E306-C042-253764182934</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut_paciente" id="B559D87A-A28B-D760-BE8C-ABE0E9A9112B">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:27:18 UTC</createdTime>
+<generatorID>097324AB-9232-2D2E-109F-CE4C44FAFD91</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>31798C48-9D63-0F5F-2A1C-5A5B239EA423</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F31FE295-71D8-B833-080A-E7E3CB8735BE" name="ATENCION_MEDICA PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 02:58:40 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0F2F3B65-773E-1574-BF83-FD09C61B5BA0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

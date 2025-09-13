@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E1EF7AE8-E801-9C48-A927-B1FF1D90A235" containerWithKeyObject="55CE2C06-5271-0A53-DEF1-400A50AF2BAC" localFKIndex="5C5A28D5-BC02-FC63-4A86-2FC3A579BDB0" name="FK_ATC_MEDICA_PACIENTE">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>097324AB-9232-2D2E-109F-CE4C44FAFD91</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<referredTableLongName>PACIENTE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5A4E80D1-F36A-16E2-F413-4DFBABC70577</referredTableID>
+<keyObject>E7B90B40-F7B7-2736-6878-EA099E3CF3BF</keyObject>
+<referredKeyID>E7B90B40-F7B7-2736-6878-EA099E3CF3BF</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>rut_paciente</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

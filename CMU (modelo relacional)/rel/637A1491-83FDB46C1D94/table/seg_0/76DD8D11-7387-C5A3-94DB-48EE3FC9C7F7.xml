@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="76DD8D11-7387-C5A3-94DB-48EE3FC9C7F7" name="AFP">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>84495052-3EDC-7386-03DF-47CF6403A20C</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_afp" id="3375C0B9-6A1B-B0C5-8CBF-E1B9345B6007">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>94B2ACAB-37F9-6ABA-F889-24E6A46BCDAA</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_afp" id="B4045B79-8ADC-583C-30EE-BAAEC4171446">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>9FBADAFE-183F-3541-D499-9EAE67E3A97E</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<constraintName>CK_AFP_NOMBRE</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;CUPRUM&quot;" description=""/>
+<valueDef value="&quot;HABITAT&quot;" description=""/>
+<valueDef value="&quot;MODELO&quot;" description=""/>
+<valueDef value="&quot;PLANVITAL&quot;" description=""/>
+<valueDef value="&quot;PROVIDA&quot;" description=""/>
+<valueDef value="&quot;UNO&quot;" description=""/>
+<valueDef value="&apos;&quot;CAPITAL&quot;    &apos;" description="  "/>
+</listOfValues>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3D54D2CE-69FB-C828-27EC-5924BAD39FB4" name="PK_AFP">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>673B821B-20C0-7019-A652-E543309D1806</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3375C0B9-6A1B-B0C5-8CBF-E1B9345B6007"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DE857DF5-EDDB-C469-9D98-BF354CF65AA0" name="AFP_nombre_afp_UN">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:42 UTC</createdTime>
+<generatorID>BD5FD0A3-6469-60B2-EBDE-74A02958139A</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B4045B79-8ADC-583C-30EE-BAAEC4171446"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

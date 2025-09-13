@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="58024AE7-367E-3FAD-394F-FE4981992E24" containerWithKeyObject="4783EE02-D493-5D58-F5D5-8EA4A5602F67" localFKIndex="BBBDBE1A-C984-1170-3724-1261F8991245" name="FK_MEDICO_AFP">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-13 01:54:43 UTC</createdTime>
+<generatorID>537908AD-810A-5D1F-9832-D84D57CB7C16</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<referredTableLongName>AFP</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>76DD8D11-7387-C5A3-94DB-48EE3FC9C7F7</referredTableID>
+<keyObject>3D54D2CE-69FB-C828-27EC-5924BAD39FB4</keyObject>
+<referredKeyID>3D54D2CE-69FB-C828-27EC-5924BAD39FB4</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_afp</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

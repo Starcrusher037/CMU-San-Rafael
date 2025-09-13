@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1E236A05-41D6-633C-1E23-E3089C09952A" name="REGION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:21:20 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_region" id="06216D11-C010-4DB0-8133-2D3B9840B8E7">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:21:28 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_region" id="F2B06AC0-DC76-00F9-2B44-8603E954D938">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:21:43 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<constraintName>CK_REGION_NOMBRE_REGION</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;ANTOFAGASTA&quot;" description=""/>
+<valueDef value="&quot;ARICA Y PARINACOTA&quot;" description=""/>
+<valueDef value="&quot;ATACAMA&quot;" description=""/>
+<valueDef value="&quot;AYSEN&quot;" description=""/>
+<valueDef value="&quot;BIO_BIO&quot;" description=""/>
+<valueDef value="&quot;COQUIMBO&quot;" description=""/>
+<valueDef value="&quot;DE LOS RIOS&quot;" description=""/>
+<valueDef value="&quot;LA ARAUCANIA&quot;" description=""/>
+<valueDef value="&quot;LOS LAGOS&quot;" description=""/>
+<valueDef value="&quot;MAGALLANES&quot;" description=""/>
+<valueDef value="&quot;MAULE&quot;" description=""/>
+<valueDef value="&quot;METROPOLITANA&quot;" description=""/>
+<valueDef value="&quot;O&apos;HIGGINS&quot;" description=""/>
+<valueDef value="&quot;TARAPACA&quot;" description=""/>
+<valueDef value="&quot;VALPARAISO&quot;" description=""/>
+<valueDef value="&quot;ÑUBLE&quot;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="72E37923-F0FC-7521-689D-92E7721A3568" name="REGION PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:21:41 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>06216D11-C010-4DB0-8133-2D3B9840B8E7</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="BBC5B915-28D2-C049-3EE2-F3C9BB40345D" name="UK_REG_NOM_REG">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 22:11:12 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<newElementsIDs>F2B06AC0-DC76-00F9-2B44-8603E954D938</newElementsIDs>
+<usedAttributes>
+<attributeRef>F2B06AC0-DC76-00F9-2B44-8603E954D938</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

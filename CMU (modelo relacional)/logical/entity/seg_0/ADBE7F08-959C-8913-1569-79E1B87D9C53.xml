@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="ADBE7F08-959C-8913-1569-79E1B87D9C53" name="PAGO_ATENCION">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:04:30 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_pago" id="0905F802-4D5B-FA43-D0FF-6DB0EDE331F8">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:04:45 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="monto_cancelado" id="96FB6082-024B-0010-0BF5-98979012B598">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:05:30 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<constraintName>CK_PAGO_ATENCION_MONTO_CANCELADO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="MONTO_CANCELADO &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo_pago" id="FEFE95A6-4999-16D8-9E96-9ADDB833B228">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:50:33 UTC</createdTime>
+<generatorID>1D0AB982-AE0A-DB32-A31A-B58A7FDDDB9A</generatorID>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<referedAttribute>959AB4D7-82DC-B110-6DB5-A333568308F2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B70A7ADC-F0C5-41FD-6AEF-D7D3BE8CD13F" name="PAGO_ATENCION PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:05:26 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0905F802-4D5B-FA43-D0FF-6DB0EDE331F8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

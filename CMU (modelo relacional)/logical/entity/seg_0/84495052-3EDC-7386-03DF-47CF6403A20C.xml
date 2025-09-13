@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="84495052-3EDC-7386-03DF-47CF6403A20C" name="AFP">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:09:15 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_afp" id="94B2ACAB-37F9-6ABA-F889-24E6A46BCDAA">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:09:23 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT042</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_afp" id="9FBADAFE-183F-3541-D499-9EAE67E3A97E">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:09:38 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<constraintName>CK_AFP_NOMBRE</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<listOfValues>
+<valueDef value="&quot;CUPRUM&quot;" description=""/>
+<valueDef value="&quot;HABITAT&quot;" description=""/>
+<valueDef value="&quot;MODELO&quot;" description=""/>
+<valueDef value="&quot;PLANVITAL&quot;" description=""/>
+<valueDef value="&quot;PROVIDA&quot;" description=""/>
+<valueDef value="&quot;UNO&quot;" description=""/>
+<valueDef value="&apos;&quot;CAPITAL&quot;    &apos;" description="  "/>
+</listOfValues>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="673B821B-20C0-7019-A652-E543309D1806" name="AFP PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 03:09:36 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>94B2ACAB-37F9-6ABA-F889-24E6A46BCDAA</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="BD5FD0A3-6469-60B2-EBDE-74A02958139A" name="UK_AFP_NOMBRE_AFP">
+<createdBy>56966</createdBy>
+<createdTime>2025-09-12 23:00:27 UTC</createdTime>
+<ownerDesignName>CMU (modelo relacional)</ownerDesignName>
+<engineerTo>
+<item key="637A1491-58D8-C034-2943-83FDB46C1D94" value="true"/>
+</engineerTo>
+<newElementsIDs>9FBADAFE-183F-3541-D499-9EAE67E3A97E</newElementsIDs>
+<usedAttributes>
+<attributeRef>9FBADAFE-183F-3541-D499-9EAE67E3A97E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
